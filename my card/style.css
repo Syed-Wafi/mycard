@@ -1,0 +1,164 @@
+/* Palette
+   Black:       #0b0b0b
+   Charcoal:    #151515
+   Gold:        #c9a227
+   Light gold:  #e6c65c
+   Text:        #e6e6e6
+   Muted text:  #a8a8a8
+*/
+
+body {
+  background-color: #0b0b0b;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 48px 16px;
+}
+
+.card {
+  display: flex;
+  width: 760px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #151515;
+  border: 2px solid #c9a227;
+  border-radius: 12px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* ---------- Left panel ---------- */
+.sidebar {
+  width: 270px;
+  flex-shrink: 0;
+  background: linear-gradient(180deg, #000000 0%, #121212 100%);
+  border-right: 2px solid #c9a227;
+  padding: 36px 24px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.photo {
+  width: 170px;
+  height: 200px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  margin: 0 auto 22px;
+  border: 3px solid #c9a227;
+  border-radius: 8px;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: normal;
+  color: #e6c65c;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.divider {
+  width: 50px;
+  height: 2px;
+  background-color: #c9a227;
+  margin: 0 auto 16px;
+}
+
+.title {
+  color: #e6e6e6;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 6px;
+}
+
+.university {
+  color: #a8a8a8;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* ---------- Right panel ---------- */
+.content {
+  flex: 1;
+  padding: 12px 36px 20px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.section {
+  padding: 20px 0;
+  border-bottom: 1px solid #2e2a1a;
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: normal;
+  color: #c9a227;
+  margin: 0 0 14px;
+  padding-left: 12px;
+  border-left: 3px solid #c9a227;
+  text-align: left;
+}
+
+.text {
+  color: #e6e6e6;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.row {
+  display: flex;
+  margin-bottom: 9px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.row:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  width: 96px;
+  flex-shrink: 0;
+  color: #a8a8a8;
+}
+
+.value {
+  color: #e6e6e6;
+  word-break: break-word;
+}
+
+a {
+  color: #e6c65c;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 640px) {
+  .card {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px solid #c9a227;
+  }
+
+  .content {
+    padding: 8px 24px 16px;
+  }
+}
